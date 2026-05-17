@@ -1,0 +1,60 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    height: 100vh;
+}
+
+nav{
+    height: 50px;
+    width: 100%;
+    background-color: #eecccc;
+}
+nav h3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    
+    padding: 50px;
+    margin: 10px;
+}
+
+.box{
+    color: black;
+    /* background-color: pink; */
+    padding: 50px;
+    border: 1px solid black;
+    cursor: pointer;
+
+    /* gap: 700px; */
+}
+
+.name{
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+}
+.name input {
+    height: 35px;
+    width: 30%;
+    padding-left: 10px;
+    margin-right: 10px;
+}
+.name button{
+    height: 35px;
+    width: 10%;
+}
